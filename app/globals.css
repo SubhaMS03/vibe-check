@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+* { box-sizing: border-box; }
+
+body {
+  background: #ffffff;
+  color: #000000;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+@keyframes bounce-in {
+  0% { transform: scale(0.8); opacity: 0; }
+  60% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+.bounce-in { animation: bounce-in 0.4s ease forwards; }
+.shake { animation: shake 0.4s ease; }
+
+.emoji-display {
+  font-size: 3.5rem;
+  line-height: 1;
+  letter-spacing: 0.1em;
+}
